@@ -37,10 +37,10 @@ var MATIERES = ["Maths", "Sciences physiques"];
 var COURS = [
    { classe: "CAP", matiere: "Maths", chapitre: "Les Statistiques", titre: "Plan de formation sur les Statistiques", type: "pdf", fichier: "pdf/statistiquesCAP.pdf" },
    { classe: "CAP", matiere: "Maths", chapitre: "Les Probabilités", titre: "Plan de formation sur les probabilités", type: "pdf", fichier: "pdf/probabilitesCAP.pdf" },
-   { classe: "CAP", matiere: "Maths", chapitre: "La Proportionalité", titre: "Plan de formation sur la Proportionélité", type: "pdf", fichier: "pdf/proportionaliteCAP.pdf" },
+   { classe: "CAP", matiere: "Maths", chapitre: "La Proportionalité", titre: "Plan de formation sur la Proportionalité", type: "pdf", fichier: "pdf/proportionaliteCAP.pdf" },
    { classe: "CAP", matiere: "Maths", chapitre: "Les Statistiques", titre: "Vidéo du cours sur les statistiques", type: "video", fichier: "videos/statistiquesCAP.mp4" },
    { classe: "CAP", matiere: "Maths", chapitre: "Les Probabilités", titre: "Vidéo du cours sur les probabilités", type: "video", fichier: "videos/probabilitesCAP.mp4" },
-   { classe: "CAP", matiere: "Maths", chapitre: "La Proportionalité", titre: "Vidéo sur la Proportionélité", type: "video", fichier: "videos/proportionaliteCAP.mp4" },
+   { classe: "CAP", matiere: "Maths", chapitre: "La Proportionalité", titre: "Vidéo sur la Proportionalité", type: "video", fichier: "videos/proportionaliteCAP.mp4" },
    { classe: "CAP", matiere: "Sciences physiques", chapitre: "Mouvements et Vitesse", titre: "Cours Mouvements et vitesse", type: "pdf", fichier: "pdf/mouvementCAP.pdf" },
    { classe: "CAP", matiere: "Sciences physiques", chapitre: "Mouvements et Vitesse", titre: "Vidéo Mouvement et Vitesse", type: "video", fichier: "videos/mouvementCAP.mp4" },
    { classe: "3e PM", matiere: "Sciences physiques", chapitre: "Les Etats de la matière", titre: "Cours vidéo sur les Etats de la matière", type: "video", fichier: "videos/etats.mp4" },
